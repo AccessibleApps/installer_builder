@@ -97,6 +97,7 @@ class TestInnoSetupIntegration:
         builder_mock = Mock()
         builder_mock.distribution = distribution
         builder_mock.register_startup = False
+        builder_mock.icon = None
 
         installer = create_installer_config(builder_mock, str(tmp_path))
 
